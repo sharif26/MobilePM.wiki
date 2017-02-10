@@ -17,6 +17,7 @@ This is a mobile app build on hybrid ionic/angular platform which can be used to
 
 <br>
 ### Using the button at top right corner, we can filter Active PM by Status (Open/Close/All) & Assigned to (Person)
+### Edit: Now it supports filter by location as well. After filtering, it remembers that and while going back & forth, it will show only the filtered result until pull to refresh is done.
 
 ![pm4](https://cloud.githubusercontent.com/assets/5523584/17144052/1b4c3e36-531b-11e6-875e-35fc86d5a523.png)
 
