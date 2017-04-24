@@ -8,6 +8,9 @@ This is a mobile app build on hybrid ionic/angular platform which can be used to
 ### After Log in, the first one is Welcome tab.
 ![pm2](https://cloud.githubusercontent.com/assets/5523584/17144049/1b4a9b76-531b-11e6-9150-9f545e687660.png)
 
+### The next tab shows the list view of all the Active PM of City
+![pm3](https://cloud.githubusercontent.com/assets/5523584/17144050/1b4aa792-531b-11e6-98ce-cf573c2c7d8d.png)
+
 
 ### After pressing on an Active PM, it will show the detailed view with PM no., the tasks info, etc. Open a Browser will open it's manual in Safari. To go the previous list view, press the button in the top left.
 
